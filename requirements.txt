@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+python-dotenv
+hindsight-client
+groq
+streamlit
+fastapi
+uvicorn
